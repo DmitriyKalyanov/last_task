@@ -25,8 +25,6 @@ export class App extends Component {
     this.$rootElement.appendChild(donateForm.$rootElement);
     this.donateList = new List();
     this.$rootElement.appendChild(this.donateList.$rootElement);
-
-    console.log(this.$total);
   }
 
   onItemCreate(amount) {
@@ -36,10 +34,6 @@ export class App extends Component {
 
     this.state.total += amount;
     this.$total.textContent = `Итого: $${this.state.total}`;
-  }
-
-  onItemDelete() {
-    
   }
 }
 

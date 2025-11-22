@@ -16,7 +16,7 @@ export class List extends Component {
     this.$listContainer.className = 'donates-container__donates';
 
     this.$rootElement.append($donatesTitle, this.$listContainer);
-    console.log(this.$rootElement);
+
   }
 
   addItem(item) {

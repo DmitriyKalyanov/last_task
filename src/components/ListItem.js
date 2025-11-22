@@ -8,8 +8,6 @@ export class ListItem extends Component {
       amount: props.amount,
     };
 
-    // const dateFormat = this.state.date.moment().subtract(10, 'days').calendar();
-
     this.$rootElement = document.createElement('div');
     this.$rootElement.className = 'donate-item';
 
